@@ -19,5 +19,6 @@ COPY pyproject.toml README.md ./
 RUN uv sync --no-dev
 
 COPY . .
+RUN chmod +x scripts/start.sh
 
-CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]
+ENTRYPOINT ["/bin/bash", "/app/scripts/start.sh"]

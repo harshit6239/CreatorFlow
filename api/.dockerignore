@@ -1,0 +1,9 @@
+# Exclude local virtual environments and caches from Docker build context
+.venv
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.alembic
+.git

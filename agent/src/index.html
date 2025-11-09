@@ -1,12 +1,168 @@
 <!doctype html>
 <html>
-  <head>
-    <meta charset="UTF-8" />
-    <title>Hello World!</title>
+    <head>
+        <meta charset="UTF-8" />
+        <meta
+            http-equiv="Content-Security-Policy"
+            content="default-src 'self' 'unsafe-inline' data:; img-src 'self' data: blob:; font-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-eval'; connect-src 'self' data: blob: http://localhost:* http://127.0.0.1:* https://localhost:* https://127.0.0.1:* ws://localhost:* ws://127.0.0.1:* wss://localhost:* wss://127.0.0.1:*"
+        />
+        <title>CreatorFlow Agent</title>
+    </head>
+    <body>
+        <main class="container">
+            <header>
+                <h1>CreatorFlow Agent</h1>
+                <p class="subtitle">
+                    Monitor a folder and forward changes to the API.
+                </p>
+                <div
+                    id="sidecar-status"
+                    class="sidecar-status"
+                    data-state="starting"
+                >
+                    AI Sidecar: Starting…
+                </div>
+            </header>
 
-  </head>
-  <body>
-    <h1>💖 Hello World!</h1>
-    <p>Welcome to your Electron application.</p>
-  </body>
+            <section class="status-card">
+                <div class="status-label">Selected folder</div>
+                <div
+                    id="folder-path"
+                    class="status-value"
+                >
+                    Waiting for selection…
+                </div>
+                <button
+                    id="choose-folder"
+                    type="button"
+                    class="primary-button"
+                >
+                    Choose folder
+                </button>
+            </section>
+
+            <section class="status-card">
+                <div class="status-label">Latest file event</div>
+                <div
+                    id="event-details"
+                    class="status-value"
+                >
+                    No changes detected yet.
+                </div>
+            </section>
+
+            <section class="status-card form-section">
+                <div class="section-header">
+                    <div>
+                        <h2>Project setup</h2>
+                        <p>
+                            Link the watched folder to a CreatorFlow project so
+                            timelines and runs can track assets.
+                        </p>
+                    </div>
+                </div>
+                <div
+                    id="project-info"
+                    class="info-panel"
+                >
+                    No project associated with this folder yet.
+                </div>
+                <form
+                    id="project-form"
+                    class="form-grid"
+                >
+                    <div class="field">
+                        <label for="project-name">Project name</label>
+                        <input
+                            id="project-name"
+                            type="text"
+                            placeholder="Blend Studio"
+                            autocomplete="off"
+                        />
+                    </div>
+                    <div class="field">
+                        <label for="project-root">Root path</label>
+                        <input
+                            id="project-root"
+                            type="text"
+                            placeholder="C:/projects/blend"
+                            autocomplete="off"
+                        />
+                    </div>
+                    <button
+                        type="submit"
+                        class="primary-button"
+                    >
+                        Create project
+                    </button>
+                    <p
+                        id="project-feedback"
+                        class="form-feedback"
+                        data-variant="info"
+                    ></p>
+                </form>
+            </section>
+
+            <section class="status-card form-section">
+                <div class="section-header">
+                    <div>
+                        <h2>Timelines &amp; runs</h2>
+                        <p>
+                            Create render timelines and manually trigger runs
+                            for the selected project.
+                        </p>
+                    </div>
+                </div>
+                <form
+                    id="pipeline-form"
+                    class="form-grid"
+                >
+                    <div class="field">
+                        <label for="pipeline-name">Timeline name</label>
+                        <input
+                            id="pipeline-name"
+                            type="text"
+                            placeholder="Blend Auto"
+                            autocomplete="off"
+                        />
+                    </div>
+                    <div class="field">
+                        <label for="pipeline-pattern">Watch pattern</label>
+                        <input
+                            id="pipeline-pattern"
+                            type="text"
+                            placeholder="*.blend"
+                            autocomplete="off"
+                        />
+                    </div>
+                    <div class="field">
+                        <label for="pipeline-preset"
+                            >Render preset (optional)</label
+                        >
+                        <input
+                            id="pipeline-preset"
+                            type="text"
+                            placeholder="cycles_low"
+                            autocomplete="off"
+                        />
+                    </div>
+                    <button
+                        type="submit"
+                        class="primary-button"
+                    >
+                        Create timeline
+                    </button>
+                    <p
+                        id="pipeline-feedback"
+                        class="form-feedback"
+                        data-variant="info"
+                    ></p>
+                </form>
+                <div
+                    id="pipeline-list"
+                    class="pipeline-list"
+                ></div>
+            </section>
+        </main>
+    </body>
 </html>

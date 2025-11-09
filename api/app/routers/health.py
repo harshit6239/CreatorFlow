@@ -6,3 +6,8 @@ router = APIRouter(tags=["health"])
 @router.get("/health", status_code=status.HTTP_200_OK)
 async def health_check() -> dict[str, str]:
     return {"status": "ok"}
+
+
+@router.post("/health", status_code=status.HTTP_200_OK)
+async def health_ping() -> dict[str, str]:
+    return {"status": "ok"}

@@ -5,13 +5,12 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
-    "markupsafe==2.1.5",
+    "fastapi>=0.114.0",
+    "uvicorn[standard]>=0.30.6",
     "numpy>=2.1.2",
-    "pillow>=11.3.0",
-    "torch>=2.5.1",
-    "torchvision>=0.20.1",
+    "pillow>=11.0.0",
+    "torch>=2.2.0",
+    "open-clip-torch>=2.24.0",
+    "faiss-cpu>=1.8.0",
+    "opencv-python-headless>=4.10.0.84",
 ]
-
-[[tool.uv.index]]
-url = "https://download.pytorch.org/whl/cu121"
-default = true

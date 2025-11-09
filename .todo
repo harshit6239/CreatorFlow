@@ -1,0 +1,4 @@
+-   [x] Wire Electron watcher to trigger pipelines on change events
+-   [x] Add minimatch dependency to agent package
+-   [ ] Test watcher debounce and trigger flow
+-   [x] Clear PostgreSQL tables in creatorflow database

@@ -1,0 +1,15 @@
+{
+    "name": "creatorflow-root",
+    "private": true,
+    "version": "0.1.0",
+    "scripts": {
+        "dev:api": "cd api && uvicorn app.main:app --reload --port 8000",
+        "dev:web": "cd web && npm run dev",
+        "dev:agent": "cd agent && npm run start",
+        "dev:docker": "docker compose -f infra/docker-compose.yml up",
+        "dev": "concurrently -c blue,magenta,green -n docker,web,agent \"npm run dev:docker\" \"npm run dev:web\" \"npm run dev:agent\""
+    },
+    "devDependencies": {
+        "concurrently": "^9.2.1"
+    }
+}

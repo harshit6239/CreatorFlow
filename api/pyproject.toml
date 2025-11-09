@@ -16,4 +16,8 @@ dependencies = [
     "httpx",
     "pydantic-settings",
     "python-multipart",
+    "pillow",
 ]
+
+[project.scripts]
+"seed-demo" = "app.seed_demo:main"

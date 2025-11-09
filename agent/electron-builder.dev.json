@@ -1,0 +1,34 @@
+{
+    "$schema": "https://json.schemastore.org/electron-builder",
+    "appId": "com.creatorflow.agent.dev",
+    "productName": "CreatorFlow Agent Dev",
+    "directories": {
+        "output": "out/dev-installer"
+    },
+    "files": [
+        "!.env",
+        "package.json",
+        "package-lock.json",
+        ".webpack/**/*",
+        "dist/**/*"
+    ],
+    "extraMetadata": {
+        "productName": "CreatorFlow Agent Dev"
+    },
+    "win": {
+        "target": [
+            {
+                "target": "nsis",
+                "arch": ["x64"]
+            }
+        ],
+        "artifactName": "CreatorFlow-Agent-Dev-${version}-${arch}.${ext}"
+    },
+    "nsis": {
+        "oneClick": false,
+        "perMachine": false,
+        "allowElevation": false,
+        "allowToChangeInstallationDirectory": true
+    },
+    "publish": null
+}

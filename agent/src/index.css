@@ -1,8 +1,251 @@
 body {
-  font-family:
-    -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial,
-    sans-serif;
-  margin: auto;
-  max-width: 38rem;
-  padding: 2rem;
+    margin: 0;
+    background-color: #f9fafb;
+    color: #0f172a;
+    font-family:
+        -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial,
+        sans-serif;
+}
+
+.container {
+    min-height: 100vh;
+    padding: 2.5rem 2rem 3rem;
+    max-width: 680px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+.subtitle {
+    margin-top: 0.25rem;
+    color: #64748b;
+    font-size: 0.95rem;
+}
+
+.sidecar-status {
+    display: inline-flex;
+    align-items: center;
+    font-size: 0.9rem;
+    font-weight: 600;
+    padding: 0.35rem 0.75rem;
+    border-radius: 9999px;
+    margin-top: 0.75rem;
+    background: #e2e8f0;
+    color: #1f2937;
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease;
+}
+
+.sidecar-status[data-state="starting"] {
+    background: #fef3c7;
+    color: #b45309;
+}
+
+.sidecar-status[data-state="ready"] {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.status-card {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 0.75rem;
+    padding: 1.5rem;
+    box-shadow: 0 10px 30px -15px rgba(15, 23, 42, 0.25);
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.status-label {
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #475569;
+}
+
+.status-value {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #0f172a;
+    word-break: break-word;
+}
+
+.primary-button {
+    align-self: flex-start;
+    border: none;
+    border-radius: 0.5rem;
+    background: #2563eb;
+    color: #ffffff;
+    padding: 0.5rem 1rem;
+    font-size: 0.95rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.primary-button:hover:not(:disabled) {
+    background: #1d4ed8;
+}
+
+.primary-button:disabled {
+    background: #9ca3af;
+    cursor: not-allowed;
+}
+
+.form-section {
+    gap: 1.25rem;
+}
+
+.section-header h2 {
+    margin: 0;
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+.section-header p {
+    margin: 0.35rem 0 0;
+    font-size: 0.9rem;
+    color: #64748b;
+}
+
+.info-panel {
+    padding: 1rem;
+    border-radius: 0.75rem;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    font-size: 0.95rem;
+    color: #0f172a;
+}
+
+.project-summary {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.project-summary__title {
+    font-weight: 600;
+}
+
+.project-summary__path {
+    font-size: 0.85rem;
+    color: #475569;
+    word-break: break-word;
+}
+
+.form-grid {
+    display: grid;
+    gap: 0.75rem;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+
+.field label {
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: #475569;
+}
+
+.field input {
+    border-radius: 0.5rem;
+    border: 1px solid #cbd5f5;
+    padding: 0.5rem 0.65rem;
+    font-size: 0.95rem;
+    color: #0f172a;
+}
+
+.field input:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+}
+
+.form-feedback {
+    margin: 0;
+    font-size: 0.85rem;
+    border-radius: 0.5rem;
+    padding: 0.45rem 0.6rem;
+    background: #f1f5f9;
+    color: #475569;
+    border: 1px solid transparent;
+}
+
+.form-feedback[data-variant="error"] {
+    background: #fee2e2;
+    color: #b91c1c;
+    border-color: #fecaca;
+}
+
+.form-feedback[data-variant="success"] {
+    background: #dcfce7;
+    color: #166534;
+    border-color: #bbf7d0;
+}
+
+.pipeline-list {
+    display: grid;
+    gap: 0.75rem;
+}
+
+.pipeline-card {
+    border: 1px solid #e2e8f0;
+    border-radius: 0.75rem;
+    padding: 1rem;
+    background: #f8fafc;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.pipeline-card__header h3 {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.pipeline-meta {
+    margin: 0.25rem 0 0;
+    font-size: 0.85rem;
+    color: #475569;
+}
+
+.run-form {
+    display: grid;
+    gap: 0.5rem;
+}
+
+.run-form input {
+    border-radius: 0.5rem;
+    border: 1px solid #cbd5f5;
+    padding: 0.45rem 0.6rem;
+    font-size: 0.9rem;
+}
+
+.run-form .primary-button {
+    justify-self: flex-start;
+}
+
+.muted {
+    font-size: 0.9rem;
+    color: #64748b;
+}
+
+.empty-state {
+    font-size: 0.9rem;
+    color: #64748b;
+    margin: 0;
 }

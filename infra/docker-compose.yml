@@ -16,6 +16,36 @@ services:
         volumes: ["../api:/app"]
         environment:
             - DATABASE_URL=postgresql+asyncpg://postgres:dev@db:5432/creatorflow
+            - CELERY_BROKER_URL=redis://redis:6379/0
+            - CELERY_RESULT_BACKEND=redis://redis:6379/0
+            - CREATORFLOW_AGENT_URL=http://host.docker.internal:19191
+            - GEMINI_API_KEY=${GEMINI_API_KEY}
         ports: ["8000:8000"]
         depends_on: [db, redis]
-        command: uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
+        extra_hosts:
+            - "host.docker.internal:host-gateway"
+
+    worker:
+        build: ../api
+        # Override entrypoint so we skip the API start script and launch Celery directly
+        entrypoint:
+            - uv
+            - run
+            - python
+            - -m
+            - celery
+            - -A
+            - app.celery_app:celery_app
+            - worker
+            - --loglevel=info
+            - --pool=solo
+        volumes: ["../api:/app"]
+        environment:
+            - DATABASE_URL=postgresql+asyncpg://postgres:dev@db:5432/creatorflow
+            - CELERY_BROKER_URL=redis://redis:6379/0
+            - CELERY_RESULT_BACKEND=redis://redis:6379/0
+            - CREATORFLOW_AGENT_URL=http://host.docker.internal:19191
+            - GEMINI_API_KEY=${GEMINI_API_KEY}
+        depends_on: [db, redis, api]
+        extra_hosts:
+            - "host.docker.internal:host-gateway"

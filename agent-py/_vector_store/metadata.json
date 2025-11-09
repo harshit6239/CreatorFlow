@@ -1,0 +1,101 @@
+[
+  {
+    "id": "8aff9454-da4d-4d06-84a2-80c5cc7cb53e",
+    "metadata": {
+      "asset_id": "string",
+      "version_id": "string",
+      "path": "C:\\Users\\harsh\\AppData\\Local\\Temp\\creatorflow-thumb-798bd_fi\\thumbnail.png",
+      "type": "image"
+    }
+  },
+  {
+    "id": "d6550a3f-4f71-4ca1-be9b-dafb5e7b9f32",
+    "metadata": {
+      "asset_id": "cb64761a-526e-40ea-848f-33d5da8ed974",
+      "version_id": "e471d3ff-6f3d-4251-859d-5f6efe3f0783",
+      "path": "C:\\Users\\harsh\\AppData\\Local\\Temp\\creatorflow-thumb-1sp81v0x\\thumbnail.png",
+      "type": "image"
+    }
+  },
+  {
+    "id": "2b97dbe9-8dc7-4472-86f8-8314fcc61629",
+    "metadata": {
+      "asset_id": "2af896ef-b8a1-4db2-9431-d49694213c52",
+      "version_id": "99fdbff5-de2a-4943-ad64-3a68e06a4c0e",
+      "path": "C:\\Users\\harsh\\AppData\\Local\\Temp\\creatorflow-thumb-q36gjvs1\\thumbnail.png",
+      "type": "image"
+    }
+  },
+  {
+    "id": "e9ceba6a-0042-4f3f-9ded-4bd52bf29345",
+    "metadata": {
+      "asset_id": "2af896ef-b8a1-4db2-9431-d49694213c52",
+      "version_id": "3508b202-18d5-4728-8e37-2a6f2f399afe",
+      "path": "C:\\Users\\harsh\\AppData\\Local\\Temp\\creatorflow-thumb-x36qr12o\\thumbnail.png",
+      "type": "image"
+    }
+  },
+  {
+    "id": "ad2c3878-6662-4492-9361-202a9fb5a224",
+    "metadata": {
+      "asset_id": "2af896ef-b8a1-4db2-9431-d49694213c52",
+      "version_id": "567f73e1-b0a0-47d7-abbd-81dfef853429",
+      "path": "C:\\Users\\harsh\\AppData\\Local\\Temp\\creatorflow-thumb-8_timfqi\\thumbnail.png",
+      "type": "image"
+    }
+  },
+  {
+    "id": "08bba280-110a-4649-91ff-8f871b7ff276",
+    "metadata": {
+      "asset_id": "2af896ef-b8a1-4db2-9431-d49694213c52",
+      "version_id": "29f5e811-d4bf-497b-9f82-15cfbdf3c5ff",
+      "path": "C:\\Users\\harsh\\AppData\\Local\\Temp\\creatorflow-thumb-pulfouz5\\thumbnail.png",
+      "type": "image"
+    }
+  },
+  {
+    "id": "698fe689-7af9-483d-bfbe-b1638735dfae",
+    "metadata": {
+      "asset_id": "2af896ef-b8a1-4db2-9431-d49694213c52",
+      "version_id": "9b41e82e-be8e-402e-bdd4-ecc700caff79",
+      "path": "C:\\Users\\harsh\\AppData\\Local\\Temp\\creatorflow-thumb-ismdf6jv\\thumbnail.png",
+      "type": "image"
+    }
+  },
+  {
+    "id": "b8556f9d-3660-4042-a32a-f887db881321",
+    "metadata": {
+      "asset_id": "2af896ef-b8a1-4db2-9431-d49694213c52",
+      "version_id": "48866f67-e718-4c31-8c02-f99505171cef",
+      "path": "C:\\Users\\harsh\\AppData\\Local\\Temp\\creatorflow-thumb-40zh3dzf\\thumbnail.png",
+      "type": "image"
+    }
+  },
+  {
+    "id": "0d90a8e3-9fbe-4bbb-a834-90b41b589df6",
+    "metadata": {
+      "asset_id": "2af896ef-b8a1-4db2-9431-d49694213c52",
+      "version_id": "2d3a9d11-f5ff-4328-ba7b-8a88e0690a49",
+      "path": "C:\\Users\\harsh\\AppData\\Local\\Temp\\creatorflow-thumb-w1ojoo99\\thumbnail.png",
+      "type": "image"
+    }
+  },
+  {
+    "id": "c4916aea-629e-4b1c-9657-60c6d57e6ba5",
+    "metadata": {
+      "asset_id": "2af896ef-b8a1-4db2-9431-d49694213c52",
+      "version_id": "2909b39b-2442-4805-a0e1-1479dd900400",
+      "path": "C:\\Users\\harsh\\AppData\\Local\\Temp\\creatorflow-thumb-uuti6qld\\thumbnail.png",
+      "type": "image"
+    }
+  },
+  {
+    "id": "9576de47-fbfb-4ecd-8588-a2f0ff8ec782",
+    "metadata": {
+      "asset_id": "2af896ef-b8a1-4db2-9431-d49694213c52",
+      "version_id": "5e6a286b-62d5-4d88-92e6-4edd87df6b5f",
+      "path": "C:\\Users\\harsh\\AppData\\Local\\Temp\\creatorflow-thumb-ujioe7z6\\thumbnail.png",
+      "type": "image"
+    }
+  }
+]
